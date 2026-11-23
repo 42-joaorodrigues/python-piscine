@@ -6,12 +6,12 @@
 
 ## Exercises
 
-| Ex | Title | Files | Status |
-|----|-------|-------|--------|
-| 00 | Load my Dataset | `load_csv.py` | Done |
-| 01 | Draw my country | `load_csv.py`, `aff_life.py` | Done |
-| 02 | Compare my country | `load_csv.py`, `aff_pop.py` | Done |
-| 03 | Draw my year | `load_csv.py`, `projection_life.py` | Done |
+| Ex | Title | Status |
+|----|-------|--------|
+| 00 | Load my Dataset | Done |
+| 01 | Draw my country | Done |
+| 02 | Compare my country | Done |
+| 03 | Draw my year | Done |
 
 Datasets used by the exercises are in [`assets/`](assets).
 
